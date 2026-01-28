@@ -1,0 +1,27 @@
+* {
+  margin: 0;
+  padding: 0;
+  box-sizing: border-box;
+}
+body {
+  background-color: #5f5959;
+}
+.active-btn {
+  background-color: pink;
+  border-color: transparent;
+}
+
+.border {
+  display: flex;
+  align-items: center;
+  gap: 40px;
+  justify-content: center;
+  margin-top: 20px;
+}
+.button {
+  width: 75px;
+  height: 80px;
+  font-size: 30px;
+  border-radius: 10px;
+  border: 1px transparent;
+}
